@@ -2,102 +2,75 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ПРОФаберлик — красота и возможности</title>
-  <meta name="description" content="ПРОФаберлик. Красота, уход, ароматы и возможности Faberlic. Регистрация по рекомендации консультанта.">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: #382b35;
-      background: #fff8fb;
-      text-align: center;
-    }
-    header {
-      padding: 55px 20px 45px;
-      background: linear-gradient(135deg, #f8dce9, #fff1f6, #eadcf7);
-    }
-    h1 { font-size: 38px; margin: 0 0 15px; }
-    header p { font-size: 19px; line-height: 1.5; }
-    main { max-width: 760px; margin: auto; padding: 30px 20px; }
-    .card {
-      background: white;
-      border-radius: 20px;
-      padding: 28px;
-      margin: 20px 0;
-      box-shadow: 0 5px 25px rgba(80, 40, 70, .08);
-    }
-    h2 { color: #a34d7c; }
-    .features { line-height: 2; font-size: 17px; }
-    .number { font-size: 24px; font-weight: bold; color: #9c4775; }
-    .button {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 17px 30px;
-      border-radius: 35px;
-      background: #a8497b;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 17px;
-    }
-    .button:hover { background: #85345f; }
-    footer { padding: 25px; color: #806b79; font-size: 13px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ПРОФаберлик — красота и возможности</title>
+<meta name="description" content="ПРОФаберлик: косметика, парфюмерия, уход и возможности сотрудничества с Faberlic.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#44323d;background:#fff8fb;line-height:1.6}
+header{background:#fff;text-align:center;padding:18px;color:#a34878;font-size:25px;font-weight:bold;letter-spacing:1px}
+.hero{min-height:460px;background:linear-gradient(90deg,rgba(65,30,48,.65),rgba(65,30,48,.08)),url('beauty-banner.png') center/cover;display:flex;align-items:center;padding:40px 8%;color:white}
+.hero-content{max-width:560px;text-shadow:0 2px 8px #694455}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.1;margin:0 0 20px}
+.hero p{font-size:21px}
+.button{display:inline-block;background:#a74778;color:white;text-decoration:none;padding:14px 25px;border-radius:30px;font-weight:bold;margin:8px 5px}
+.button.light{background:white;color:#98436e}
+section{max-width:1050px;margin:35px auto;padding:20px}
+h2{text-align:center;color:#a34878;font-size:30px}
+.intro{text-align:center;font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border-radius:18px;padding:25px;text-align:center;box-shadow:0 5px 22px #8e52751a}
+.card .emoji{font-size:40px}
+.card h3{color:#a34878}
+.join{background:#f6e2ec;border-radius:22px;text-align:center;padding:35px 20px}
+.number{font-size:25px;font-weight:bold;color:#9e4274}
+footer{text-align:center;padding:30px;color:#806b79;font-size:13px}
+</style>
 </head>
 <body>
 
-<header>
-  <h1>ПРОФаберлик</h1>
-  <p>Красота, уход и новые возможности!</p>
-</header>
+<header>ПРОФаберлик</header>
 
-<main>
-  <section class="card">
-    <h2>Добро пожаловать!</h2>
-    <p>
-      Откройте для себя мир Faberlic:
-      косметику, парфюмерию, средства ухода
-      и товары для всей семьи.
-    </p>
-  </section>
+<div class="hero">
+  <div class="hero-content">
+    <h1>Красота начинается с тебя</h1>
+    <p>Открой мир Faberlic: косметика, ароматы, уход и новые возможности.</p>
+    <a class="button light" href="#clients">Хочу выбирать продукцию</a>
+    <a class="button" href="#partners">Хочу стать партнёром</a>
+  </div>
+</div>
 
-  <section class="card">
-    <h2>Почему выбирают Faberlic?</h2>
-    <div class="features">
-      ✨ Косметика и уход<br>
-      🌸 Ароматы и парфюмерия<br>
-      💗 Товары для дома и семьи<br>
-      🎁 Каталоги, новинки и акции<br>
-      🤝 Поддержка при первом заказе
-    </div>
-  </section>
+<section id="clients">
+  <h2>Мир красоты и ухода</h2>
+  <p class="intro">Знакомься с ассортиментом Faberlic и выбирай то, что подходит именно тебе.</p>
+  <div class="cards">
+    <div class="card"><div class="emoji">🌸</div><h3>Красота</h3><p>Косметика и средства для ежедневного ухода.</p></div>
+    <div class="card"><div class="emoji">🌷</div><h3>Парфюмерия</h3><p>Ароматы для разных настроений и событий.</p></div>
+    <div class="card"><div class="emoji">✨</div><h3>Уход</h3><p>Продукты для ухода за собой и близкими.</p></div>
+    <div class="card"><div class="emoji">🏡</div><h3>Для дома</h3><p>Полезные товары для повседневной жизни.</p></div>
+  </div>
+  <p class="intro"><a class="button" href="https://faberlic.com/by/ru?sponsornumber=748295557" target="_blank" rel="noopener">Перейти на сайт Faberlic</a></p>
+</section>
 
-  <section class="card">
-    <h2>Регистрация в Faberlic</h2>
-    <p>Регистрация по рекомендации консультанта</p>
-    <p>Номер консультанта:</p>
+<section id="partners">
+  <div class="join">
+    <h2>Тебе интересны новые возможности?</h2>
+    <p>Узнай об условиях сотрудничества с Faberlic, регистрации и работе консультанта.</p>
+    <p>Регистрация по рекомендации консультанта:</p>
     <div class="number">748295557</div>
+    <a class="button" href="https://faberlic.com/by/ru?sponsornumber=748295557" target="_blank" rel="noopener">Узнать о регистрации</a>
+  </div>
+</section>
 
-    <a class="button"
-       href="https://faberlic.com/by/ru?sponsornumber=748295557"
-       target="_blank"
-       rel="noopener">
-       Зарегистрироваться
-    </a>
-  </section>
-
-  <section class="card">
-    <h2>Будем рады знакомству!</h2>
-    <p>Присоединяйтесь к ПРОФаберлик.</p>
-  </section>
-</main>
+<section>
+  <h2>Добро пожаловать в ПРОФаберлик!</h2>
+  <p class="intro">Будем рады знакомству и поможем сделать первые шаги в мире Faberlic.</p>
+</section>
 
 <footer>
-  ПРОФаберлик · Информационная страница независимого консультанта.
-  Регистрация осуществляется на официальном сайте Faberlic.
+  ПРОФаберлик — информационная страница независимого консультанта.<br>
+  Регистрация и оформление заказов осуществляются на официальном сайте Faberlic.
 </footer>
 
 </body>
