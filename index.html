@@ -5,29 +5,225 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ПРОФаберлик — красота и возможности</title>
-<meta name="description" content="ПРОФаберлик: косметика, парфюмерия, уход и возможности сотрудничества с Faberlic.">
+<meta name="description" content="ПРОФаберлик: красота, парфюмерия, уход и возможности сотрудничества с Faberlic.">
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#44323d;background:#fff8fb;line-height:1.6}
-header{background:#fff;text-align:center;padding:18px;color:#a34878;font-size:25px;font-weight:bold;letter-spacing:1px}
-.hero{min-height:460px;background:linear-gradient(90deg,rgba(65,30,48,.65),rgba(65,30,48,.08)),url('beauty-banner.png') center/cover;display:flex;align-items:center;padding:40px 8%;color:white}
-.hero-content{max-width:560px;text-shadow:0 2px 8px #694455}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.1;margin:0 0 20px}
-.hero p{font-size:21px}
-.button{display:inline-block;background:#a74778;color:white;text-decoration:none;padding:14px 25px;border-radius:30px;font-weight:bold;margin:8px 5px}
-.button.light{background:white;color:#98436e}
-section{max-width:1050px;margin:35px auto;padding:20px}
-h2{text-align:center;color:#a34878;font-size:30px}
-.intro{text-align:center;font-size:18px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:white;border-radius:18px;padding:25px;text-align:center;box-shadow:0 5px 22px #8e52751a}
-.card .emoji{font-size:40px}
-.card h3{color:#a34878}
-.join{background:#f6e2ec;border-radius:22px;text-align:center;padding:35px 20px}
-.number{font-size:25px;font-weight:bold;color:#9e4274}
-footer{text-align:center;padding:30px;color:#806b79;font-size:13px}
+
+body{
+  margin:0;
+  font-family:Georgia,'Times New Roman',serif;
+  color:#59434b;
+  background:#fffaf8;
+  line-height:1.7;
+  font-style:italic;
+}
+
+header{
+  background:#fff;
+  text-align:center;
+  padding:15px;
+  color:#a77b42;
+  font-size:27px;
+  font-weight:bold;
+  letter-spacing:2px;
+  font-style:italic;
+  border-bottom:1px solid #e8d5b5;
+}
+
+.hero{
+  min-height:440px;
+  background:
+    linear-gradient(90deg,rgba(49,25,39,.62),rgba(49,25,39,.12)),
+    url('beauty-banner.png') center/cover;
+  display:flex;
+  align-items:center;
+  padding:40px 8%;
+  color:white;
+}
+
+.hero-content{
+  max-width:560px;
+  text-shadow:0 2px 8px #49313c;
+}
+
+h1{
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.2;
+  margin:0 0 16px;
+  font-style:italic;
+}
+
+.hero p{
+  font-size:19px;
+  color:#fff4df;
+}
+
+.button{
+  display:inline-block;
+  background:#a77b42;
+  color:white;
+  text-decoration:none;
+  padding:13px 23px;
+  border-radius:30px;
+  font-weight:bold;
+  margin:8px 5px;
+  font-style:italic;
+  transition:.3s;
+}
+
+.button:hover{
+  background:#805b30;
+}
+
+.button.light{
+  background:#fffaf3;
+  color:#98703c;
+}
+
+section{
+  max-width:1100px;
+  margin:40px auto;
+  padding:20px;
+}
+
+h2{
+  text-align:center;
+  color:#a77b42;
+  font-size:29px;
+  font-style:italic;
+  font-weight:normal;
+}
+
+h2:after{
+  content:"";
+  display:block;
+  width:75px;
+  height:1px;
+  background:#c7a46d;
+  margin:12px auto;
+}
+
+.intro{
+  text-align:center;
+  font-size:18px;
+  font-style:italic;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+  margin-top:28px;
+}
+
+.card{
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 5px 22px #8e52751a;
+  border:1px solid #eee1d0;
+}
+
+.card img{
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  display:block;
+}
+
+.card-content{
+  padding:18px 20px 22px;
+}
+
+.card h3{
+  color:#a77b42;
+  font-size:23px;
+  font-style:italic;
+  font-weight:normal;
+  margin:5px 0;
+}
+
+.card p{
+  font-style:italic;
+  margin:5px 0;
+}
+
+.join{
+  background:linear-gradient(135deg,#f8e9e9,#f7eddf);
+  border:1px solid #e5d0ae;
+  border-radius:24px;
+  padding:30px;
+}
+
+.join-layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  align-items:center;
+}
+
+.join img{
+  width:100%;
+  height:340px;
+  object-fit:cover;
+  border-radius:18px;
+}
+
+.join h2{
+  margin-top:0;
+}
+
+.benefits{
+  padding-left:20px;
+  font-style:italic;
+}
+
+.benefits li{
+  margin:9px 0;
+}
+
+.number{
+  font-size:25px;
+  font-weight:bold;
+  color:#a77b42;
+  text-align:center;
+  letter-spacing:2px;
+}
+
+.welcome{
+  text-align:center;
+  padding:20px;
+}
+
+.welcome h2{
+  font-size:30px;
+}
+
+footer{
+  text-align:center;
+  padding:30px 15px;
+  color:#8c7880;
+  font-size:13px;
+  border-top:1px solid #eadbc9;
+}
+
+@media(max-width:700px){
+  .join-layout{
+    grid-template-columns:1fr;
+  }
+  .join img{
+    height:270px;
+  }
+  .hero{
+    min-height:400px;
+    padding:30px 6%;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header>ПРОФаберлик</header>
@@ -43,29 +239,97 @@ footer{text-align:center;padding:30px;color:#806b79;font-size:13px}
 
 <section id="clients">
   <h2>Мир красоты и ухода</h2>
-  <p class="intro">Знакомься с ассортиментом Faberlic и выбирай то, что подходит именно тебе.</p>
+  <p class="intro">
+    Знакомься с ассортиментом Faberlic и выбирай то,
+    что подходит именно тебе.
+  </p>
+
   <div class="cards">
-    <div class="card"><div class="emoji">🌸</div><h3>Красота</h3><p>Косметика и средства для ежедневного ухода.</p></div>
-    <div class="card"><div class="emoji">🌷</div><h3>Парфюмерия</h3><p>Ароматы для разных настроений и событий.</p></div>
-    <div class="card"><div class="emoji">✨</div><h3>Уход</h3><p>Продукты для ухода за собой и близкими.</p></div>
-    <div class="card"><div class="emoji">🏡</div><h3>Для дома</h3><p>Полезные товары для повседневной жизни.</p></div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=85" alt="Косметика и красота">
+      <div class="card-content">
+        <h3>Красота</h3>
+        <p>Косметика и средства для ежедневного ухода.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=85" alt="Парфюмерия">
+      <div class="card-content">
+        <h3>Парфюмерия</h3>
+        <p>Ароматы для разных настроений и событий.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85" alt="Средства для ухода">
+      <div class="card-content">
+        <h3>Уход</h3>
+        <p>Продукты для ухода за собой и близкими.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=800&q=85" alt="Товары для дома">
+      <div class="card-content">
+        <h3>Для дома</h3>
+        <p>Полезные товары для повседневной жизни.</p>
+      </div>
+    </div>
+
   </div>
-  <p class="intro"><a class="button" href="https://faberlic.com/by/ru?sponsornumber=748295557" target="_blank" rel="noopener">Перейти на сайт Faberlic</a></p>
+
+  <p class="intro">
+    <a class="button" href="https://faberlic.com/by/ru?sponsornumber=748295557" target="_blank" rel="noopener">
+      Перейти на сайт Faberlic
+    </a>
+  </p>
 </section>
 
 <section id="partners">
   <div class="join">
-    <h2>Тебе интересны новые возможности?</h2>
-    <p>Узнай об условиях сотрудничества с Faberlic, регистрации и работе консультанта.</p>
-    <p>Регистрация по рекомендации консультанта:</p>
-    <div class="number">748295557</div>
-    <a class="button" href="https://faberlic.com/by/ru?sponsornumber=748295557" target="_blank" rel="noopener">Узнать о регистрации</a>
+    <div class="join-layout">
+
+      <div>
+        <h2>Тебе интересны новые возможности?</h2>
+
+        <p>
+          Открой для себя мир красоты, общения
+          и новых перспектив вместе с Faberlic!
+        </p>
+
+        <ul class="benefits">
+          <li>Возможность работать удалённо.</li>
+          <li>Удобный график и работа в комфортном темпе.</li>
+          <li>Знакомство с красивой и полезной продукцией.</li>
+          <li>Возможность дополнительного дохода.</li>
+          <li>Поддержка и помощь на первых шагах.</li>
+        </ul>
+
+        <p>Регистрация по рекомендации консультанта:</p>
+
+        <div class="number">748295557</div>
+
+        <p style="text-align:center">
+          <a class="button" href="https://faberlic.com/by/ru?sponsornumber=748295557" target="_blank" rel="noopener">
+            Хочу узнать подробнее
+          </a>
+        </p>
+      </div>
+
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85" alt="Девушка — вдохновение и новые возможности">
+
+    </div>
   </div>
 </section>
 
-<section>
+<section class="welcome">
   <h2>Добро пожаловать в ПРОФаберлик!</h2>
-  <p class="intro">Будем рады знакомству и поможем сделать первые шаги в мире Faberlic.</p>
+  <p class="intro">
+    Будем рады знакомству и поможем сделать первые шаги
+    в прекрасном мире Faberlic.
+  </p>
 </section>
 
 <footer>
@@ -75,3 +339,4 @@ footer{text-align:center;padding:30px;color:#806b79;font-size:13px}
 
 </body>
 </html>
+
